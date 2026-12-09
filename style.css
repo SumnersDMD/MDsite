@@ -580,3 +580,42 @@ img { display: block; max-width: 100%; }
   color: var(--text-muted);
   font-style: italic;
 }
+
+@media (min-width: 761px) {
+  body { text-align: center; }
+
+  .header-inner,
+  .nav {
+    justify-content: center;
+  }
+
+  .header-inner { flex-direction: column; }
+
+  .hero h1,
+  .lead,
+  .section-head,
+  .faq__answer {
+    margin-inline: auto;
+  }
+
+  .btn-row,
+  .chips {
+    justify-content: center;
+  }
+
+  .doctor {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .doctor__portrait { max-width: 320px; }
+
+  .faq summary { justify-content: center; }
+
+  .footer-col ul { justify-items: center; }
+
+  .footer-bottom,
+  .cta-band {
+    justify-content: center;
+  }
+}
