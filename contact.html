@@ -17,13 +17,14 @@
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="index.html">
-        <img src="logo-trimmed.png" alt="Minden Dental">
+        <img src="images/logo-trimmed-480.png" alt="Minden Dental">
       </a>
       <nav aria-label="Main navigation">
         <ul class="nav">
           <li><a href="index.html">Our Office</a></li>
           <li><a href="contact.html" aria-current="page">Contact</a></li>
           <li><a href="contact.html#reviews">Reviews</a></li>
+          <li><a class="new-patient" href="forms.html">New Patient</a></li>
           <li><a href="forms.html">Forms</a></li>
           <li><a href="faq.html">FAQ</a></li>
           <li><a href="blog.html">Blog</a></li>
@@ -35,11 +36,9 @@
   <main id="main">
     <section class="hero hero--compact">
       <div class="container">
-        <p class="eyebrow">Contact</p>
         <h1>Get in touch with Minden Dental.</h1>
         <p class="lead">
           Use the contact information below to call, email, or find the office.
-          Replace the bracketed placeholders with the details from the current site.
         </p>
       </div>
     </section>
@@ -48,7 +47,6 @@
       <div class="container">
         <div class="section-head">
           <h2 id="contact-details">Office information</h2>
-          <p class="lead note"></p>
         </div>
 
         <div class="card-grid">
@@ -64,7 +62,7 @@
           <div class="card">
             <h3>Phone</h3>
             <p>
-              Phone: (775) 782-7705<br>
+              <a href="tel:+17757827705">(775) 782-7705</a>
             </p>
           </div>
 
@@ -80,9 +78,10 @@
             <h3>Office hours</h3>
             <p class="office-hours">
               Mon–Thu: 7:30 AM–4:00 PM<br>
-              Friday: 8:00 AM–2:00 PM<br>
+              Friday*: 8:00 AM–2:00 PM<br>
               Saturday–Sunday: Closed
             </p>
+            <p><small>* We’re typically open only on the first and third Fridays of each month.</small></p>
             
         </div>
       </div>
@@ -95,7 +94,9 @@
           <p class="lead">1664 US HWY 395 North, Suite 201, Minden, NV 89423</p>
         </div>
         <div class="office-location">
-          <img src="images/sign.jpg" alt="Minden Dental listed on The Plaza sign at the driveway entrance">
+          <img src="images/sign-960.jpg"
+            srcset="images/sign-480.jpg 480w, images/sign-960.jpg 960w, images/sign-1440.jpg 1440w"
+            sizes="(max-width: 800px) 94vw, 540px" loading="lazy" alt="Minden Dental listed on The Plaza sign at the driveway entrance">
           <iframe title="Google Maps location of Minden Dental"
             src="https://www.google.com/maps?q=1664+US+Hwy+395+North%2C+Minden%2C+NV+89423&amp;z=17&amp;output=embed"
             loading="lazy" allowfullscreen></iframe>
@@ -115,7 +116,7 @@
         <div class="cta-band">
           <div>
             <h2>Not sure where to start?</h2>
-            <p>See the FAQ or check back soon for online forms and payment options.</p>
+            <p>Find answers to common questions or download patient forms before your visit.</p>
           </div>
           <div class="btn-row">
             <a class="btn btn-primary" href="faq.html">Read the FAQ</a>
@@ -146,7 +147,7 @@
         <p><a href="https://www.google.com/maps/search/?api=1&amp;query=1664+US+HWY+395+North%2C+Suite+201%2C+Minden%2C+NV+89423" target="_blank" rel="noopener noreferrer">1664 US HWY 395 North<br>
               Suite 201<br>
               Minden, NV 89423</a></p>
-        <p>(775) 782-7705</p>
+        <p><a href="tel:+17757827705">(775) 782-7705</a></p>
         <p>
               <a href="mailto:office@mindendental.com">office@mindendental.com</a>
             </p>

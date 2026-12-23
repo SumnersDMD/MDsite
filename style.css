@@ -162,6 +162,12 @@ img { display: block; max-width: 100%; }
   transition: color 0.18s ease, background-color 0.18s ease;
 }
 
+.nav .new-patient {
+  background: var(--color-accent);
+  color: var(--color-dark);
+  font-weight: 700;
+}
+
 .nav a:hover {
   color: var(--text-primary);
   background: var(--bg-surface);
@@ -279,6 +285,7 @@ img { display: block; max-width: 100%; }
   text-align: center;
 }
 
+.call-text-button,
 .bill-button {
   position: fixed;
   right: 32px;
@@ -297,8 +304,16 @@ img { display: block; max-width: 100%; }
   cursor: pointer;
 }
 
+.call-text-button {
+  right: 1rem;
+  bottom: calc(4px + env(safe-area-inset-bottom, 0px));
+  background: var(--color-primary);
+}
+.call-text-button:hover { background: #304b70; }
+
 .bill-button:hover { background: #4259bd; }
 
+#call-text-dialog,
 #bill-dialog {
   width: min(26rem, 92vw);
   padding: 1.5rem;
@@ -308,6 +323,7 @@ img { display: block; max-width: 100%; }
   background: var(--bg-surface);
 }
 
+#call-text-dialog::backdrop,
 #bill-dialog::backdrop { background: rgb(23 42 70 / 55%); }
 #bill-dialog a { color: var(--color-primary); text-decoration: underline; white-space: nowrap; }
 #bill-dialog button { cursor: pointer; }

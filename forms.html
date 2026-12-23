@@ -17,13 +17,14 @@
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="index.html">
-        <img src="logo-trimmed.png" alt="Minden Dental">
+        <img src="images/logo-trimmed-480.png" alt="Minden Dental">
       </a>
       <nav aria-label="Main navigation">
         <ul class="nav">
           <li><a href="index.html">Our Office</a></li>
           <li><a href="contact.html">Contact</a></li>
           <li><a href="contact.html#reviews">Reviews</a></li>
+          <li><a class="new-patient" href="forms.html">New Patient</a></li>
           <li><a href="forms.html" aria-current="page">Forms</a></li>
           <li><a href="faq.html">FAQ</a></li>
           <li><a href="blog.html">Blog</a></li>
@@ -54,7 +55,7 @@
           </div>
 
           <div class="card download-card">
-            <h3>HIPPA Consent</h3>
+            <h3>HIPAA Consent</h3>
             <a class="btn btn-primary" href="forms/Consent%20-%20HIPPA-fillable.pdf" download="Consent - HIPPA-fillable.pdf">Download Fillable PDF</a>
           </div>
 
@@ -93,7 +94,7 @@
         <p><a href="https://www.google.com/maps/search/?api=1&amp;query=1664+US+HWY+395+North%2C+Suite+201%2C+Minden%2C+NV+89423" target="_blank" rel="noopener noreferrer">1664 US HWY 395 North<br>
               Suite 201<br>
               Minden, NV 89423</a></p>
-        <p>(775) 782-7705</p>
+        <p><a href="tel:+17757827705">(775) 782-7705</a></p>
         <p>
               <a href="mailto:office@mindendental.com">office@mindendental.com</a>
             </p>
@@ -105,52 +106,20 @@
             <a class="btn btn-ghost" href="financing.html">Financing options</a>
     </div>
   </footer>
-    <!-- CHERRY WIDGET BEGIN -->
+    <button type="button" class="call-text-button" aria-haspopup="dialog" aria-controls="call-text-dialog">Call or Text</button>
+    <dialog id="call-text-dialog" aria-labelledby="call-text-title">
+      <h2 id="call-text-title">Contact Minden Dental</h2>
+      <p><a href="tel:+17757827705">(775) 782-7705</a></p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="tel:+17757827705">Call</a>
+        <a class="btn btn-primary" href="sms:+17757827705">Text</a>
+        <form method="dialog"><button class="btn btn-ghost">Close</button></form>
+      </div>
+    </dialog>
     <script>
-    (function (w, d, s, o, f, js, fjs) {
-      w[o] = w[o] || function () {
-        (w[o].q = w[o].q || []).push(arguments);
-      };
-      (js = d.createElement(s)), (fjs = d.getElementsByTagName(s)[0]);
-      js.id = o;
-      js.src = f;
-      js.async = 1;
-      fjs.parentNode.insertBefore(js, fjs);
-    })(window, document, "script", "_hw", "https://files.withcherry.com/widgets/widget.js");
-    _hw("init", {
-      debug: false,
-      variables: {
-        slug: "minden-dental-llc",
-        name: "Minden Dental, LLC ",
-        images: [21],
-        customLogo: "",
-        defaultPurchaseAmount: 2000,
-        customImage: "",
-        imageCategory: "dental",
-        language: "en",
-      },
-      styles: {
-        primaryColor: "#596FD4",
-        secondaryColor: "#596FD410",
-        fontFamily: "Montserrat",
-        headerFontFamily: "Montserrat",
-        floatingEstimator: {
-          position: "bottom-right",
-          offset: {
-            x: "0px",
-            y: "0px"
-          },
-          zIndex: 9999,
-          ctaFontFamily: "Montserrat",
-          bodyFontFamily: "Montserrat",
-          ctaColor: "#596FD4",
-          ctaTextColor: "#FFFFFF"
-        }
-      }
-    }, ["floatingEstimator"]);
+      document.querySelector('.call-text-button').addEventListener('click', () => {
+        document.getElementById('call-text-dialog').showModal();
+      });
     </script>
-    <div id="floatingEstimator"></div>
-    <!-- CHERRY WIDGET END -->
-    <script src="billing.js"></script>
 </body>
 </html>
