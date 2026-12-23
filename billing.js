@@ -9,7 +9,7 @@
     </button>
     <dialog id="bill-dialog" aria-labelledby="bill-title" aria-describedby="bill-info">
       <h2 id="bill-title">Pay my bill</h2>
-      <p id="bill-info">Please call Minden Dental at <a href="tel:+17757827705">(775) 782-7705</a> to request an invoice. As part of our HIPAA privacy practices, we’ll verify your identity over the phone. You'll then receive an invoice you can pay online.</p>
+      <p id="bill-info">Please call or textMinden Dental at <a href="tel:+17757827705">(775) 782-7705</a> to request an invoice. As part of our HIPAA privacy practices, we’ll verify your identity over the phone. You'll then receive an invoice you can pay online.</p>
       <form method="dialog"><button class="btn btn-primary" type="submit">Close</button></form>
     </dialog>
   `);

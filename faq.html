@@ -23,6 +23,7 @@
         <ul class="nav">
           <li><a href="index.html">Our Office</a></li>
           <li><a href="contact.html">Contact</a></li>
+          <li><a href="contact.html#reviews">Reviews</a></li>
           <li><a href="forms.html">Forms</a></li>
           <li><a href="faq.html" aria-current="page">FAQ</a></li>
           <li><a href="blog.html">Blog</a></li>
@@ -34,40 +35,46 @@
   <main id="main">
     <section class="hero hero--compact">
       <div class="container">
-        <p class="eyebrow">FAQ</p>
         <h1>Questions people ask us most.</h1>
-        <p class="lead">
-          These are the questions that come up most often on the phone. Replace the
-          placeholder answers with your office’s confirmed policies.
-        </p>
+     
       </div>
     </section>
 
     <section class="section" aria-labelledby="faq-list">
       <div class="container">
         <div class="section-head">
-          <h2 id="faq-list">Frequently asked questions</h2>
-          <p class="lead">Click a question to expand the answer.</p>
+                    <p class="lead">Click a question to expand the answer.</p>
         </div>
 
         <details class="faq">
           <summary>Are you accepting new patients?</summary>
           <div class="faq__answer">
-            <p>depends.. are you annoying?</p>
+            <p>yes, depending on your flexibility we can get you in!</p>
           </div>
         </details>
 
         <details class="faq">
           <summary>What are your office hours?</summary>
           <div class="faq__answer">
-            <p>Answer placeholder — list confirmed office hours here.</p>
+            <p>We’re open Monday through Thursday from 7:30 AM to 4:00 PM. Friday hours are 8:00 AM to 2:00 PM, typically only on the first and third Fridays of each month. We’re closed on weekends.</p>
           </div>
         </details>
 
         <details class="faq">
           <summary>Which doctor is the most handsome?</summary>
           <div class="faq__answer">
-            <p>trick question!</p>
+            <div class="btn-row" id="doctor-vote">
+              <button type="button" class="btn btn-primary" data-result="100%">Dr. Budd</button>
+              <button type="button" class="btn btn-primary" data-result="how dare you">George Clooney on ER</button>
+            </div>
+            <p role="status"><strong id="vote-result"></strong></p>
+            <script>
+              document.querySelectorAll('#doctor-vote button').forEach(button => {
+                button.addEventListener('click', () => {
+                  document.getElementById('vote-result').textContent = button.dataset.result + '!';
+                });
+              });
+            </script>
           </div>
         </details>
 
@@ -75,15 +82,15 @@
           <summary>Do you take my insurance?</summary>
           <div class="faq__answer">
             <p>
-              Answer placeholder — confirm which plans the office accepts. A starting list of
-              major insurances can go here once verified.
+             We are in-network with the following providers. We are also happy to work as out-of-network providers, and we can provide estimates for self-pay patients.
             </p>
             <ul class="chips" aria-label="Insurance list placeholder">
-              <li>[Insurance provider 1]</li>
-              <li>[Insurance provider 2]</li>
-              <li>[Insurance provider 3]</li>
-              <li>[Insurance provider 4]</li>
-              <li>[Insurance provider 5]</li>
+              <li>Delta Dental Premier (not PPO)</li>
+              <li>Blue Cross Blue Shield</li>
+              <li>United Healthcare</li>
+              <li>Aetna</li>
+              <li>Cigna</li>
+              <li>United Concordia</li>
             </ul>
           </div>
         </details>
@@ -91,7 +98,7 @@
         <details class="faq">
           <summary>What if I don’t have insurance?</summary>
           <div class="faq__answer">
-            <p>Answer placeholder — explain self-pay options, estimates, and payment-plan availability.</p>
+            <p>Our Kleer dental membership plan is an alternative to dental insurance. For a membership fee, you get discounts on select dental services. Ask us which services are included and how much you could save.</p>
           </div>
         </details>
 
@@ -105,9 +112,14 @@
         <details class="faq">
           <summary>What should I bring to my first visit?</summary>
           <div class="faq__answer">
-            <p>
-              Money
-            </p>
+            <p>Please bring the following to your first visit:</p>
+            <ul>
+              <li>A photo ID and your dental insurance card, if you have one</li>
+              <li>A list of current medications, allergies, and medical conditions</li>
+              <li>Any completed new patient forms</li>
+              <li>Recent dental X-rays or a referral, if available</li>
+              <li>A payment method for any amount due at your visit</li>
+            </ul>
           </div>
         </details>
 
@@ -115,8 +127,9 @@
           <summary>What if I have a dental emergency?</summary>
           <div class="faq__answer">
             <p>
-              Answer placeholder — explain how to reach the office during business hours and
-              what to do after hours. If the situation is life-threatening, call 911.
+              <strong>If the situation is life-threatening, call 911 immediately.</strong>
+              For all other dental emergencies, call our office at
+              <a href="tel:+17757827705">(775) 782-7705</a>, even after normal business hours.
             </p>
           </div>
         </details>
@@ -125,16 +138,15 @@
           <summary>Do you offer payment plans?</summary>
           <div class="faq__answer">
             <p>
-              Answer placeholder — explain current payment options. The Forms page will
-              eventually link to payment-plan setup.
+              yes, we offer financing through Cherry. You can apply online and get approved in minutes. In select cases, we can also offer in-office payment plans. Ask the front desk for details.
             </p>
           </div>
         </details>
 
         <details class="faq">
-          <summary>What does "bye felicia" mean?</summary>
+          <summary>I'm moving and need to transfer my dental records. how do I proceed?</summary>
           <div class="faq__answer">
-            <p>Answer placeholder — explain the records-request process and any forms required.</p>
+            <p>To transfer your dental records, please contact our office and provide your consent for the release of your records.</p>
           </div>
         </details>
       </div>
@@ -145,7 +157,7 @@
         <div class="cta-band">
           <div>
             <h2>Still have a question?</h2>
-            <p>Contact the office and we’ll help.</p>
+            <p>Call or text the office and we’ll help.</p>
           </div>
           <a class="btn btn-primary" href="contact.html">Contact Minden Dental</a>
         </div>
