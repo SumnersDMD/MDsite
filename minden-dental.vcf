@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Minden Dental;;;;
+FN:Minden Dental
+ORG:Minden Dental
+X-ABShowAs:COMPANY
+TEL;TYPE=WORK,VOICE:+17757827705
+EMAIL;TYPE=WORK:office@mindendental.com
+ADR;TYPE=WORK:;;1664 US Hwy 395 North\, Suite 201;Minden;NV;89423;USA
+END:VCARD
