@@ -118,7 +118,9 @@
         </div>
 
         <article class="doctor">
-          <img class="doctor__portrait" src="Mr%20Ed.jpeg" alt="Mr. Ed, shown as Dr. Budd's portrait">
+          <button type="button" class="portrait-button" aria-label="Enlarge Dr. Budd's photo" aria-haspopup="dialog">
+            <img class="doctor__portrait" src="Mr%20Ed.jpeg" alt="Mr. Ed, shown as Dr. Budd's portrait">
+          </button>
           <div>
             <h3>Dr. Budd</h3>
             <p class="doctor__role">Dentist</p>
@@ -134,7 +136,9 @@
         </article>
 
         <article class="doctor">
-          <img class="doctor__portrait" src="images/scott%20fam.JPG" alt="Dr. Scott with his family">
+          <button type="button" class="portrait-button" aria-label="Enlarge Dr. Scott's photo" aria-haspopup="dialog">
+            <img class="doctor__portrait" src="images/scott%20fam.JPG" alt="Dr. Scott with his family">
+          </button>
           <div>
             <h3>Dr. Scott</h3>
             <p class="doctor__role">Dentist</p>
@@ -266,6 +270,25 @@
     </script>
     <div id="floatingEstimator"></div>
     <!-- CHERRY WIDGET END -->
+    <dialog id="portrait-viewer" aria-label="Enlarged doctor photo">
+      <form method="dialog"><button aria-label="Close photo" autofocus>&times;</button></form>
+      <img alt="">
+    </dialog>
+    <script>
+      const viewer = document.getElementById('portrait-viewer');
+      const enlargedPhoto = viewer.querySelector('img');
+      document.querySelectorAll('.portrait-button').forEach(button => {
+        button.addEventListener('click', () => {
+          const photo = button.querySelector('img');
+          enlargedPhoto.src = photo.src;
+          enlargedPhoto.alt = photo.alt;
+          viewer.showModal();
+        });
+      });
+      viewer.addEventListener('click', event => {
+        if (event.target === viewer) viewer.close();
+      });
+    </script>
     <script src="billing.js"></script>
 </body>
 </html>

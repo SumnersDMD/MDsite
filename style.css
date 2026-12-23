@@ -503,6 +503,60 @@ img.photo--wide {
   border-radius: var(--radius);
 }
 
+.portrait-button {
+  position: relative;
+  width: 100%;
+  max-width: 320px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius);
+  background: transparent;
+  cursor: zoom-in;
+}
+
+.portrait-button::after,
+#portrait-viewer button {
+  position: absolute;
+  right: 0.75rem;
+  display: grid;
+  place-items: center;
+  border: 1px solid white;
+  border-radius: 50%;
+  color: white;
+  background: var(--color-primary);
+  font: 1.5rem/1 sans-serif;
+}
+
+.portrait-button::after {
+  content: "+";
+  bottom: 0.75rem;
+  width: 1.375rem;
+  height: 1.375rem;
+  font-size: 1rem;
+}
+
+#portrait-viewer {
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius);
+  background: transparent;
+}
+
+#portrait-viewer::backdrop { background: rgb(10 20 36 / 85%); }
+#portrait-viewer img {
+  width: min(92vw, 1100px);
+  max-height: 90vh;
+  object-fit: contain;
+}
+
+#portrait-viewer button {
+  top: 0.75rem;
+  width: 44px;
+  height: 44px;
+  cursor: pointer;
+}
+
 .doctor__portrait {
   width: 100%;
   aspect-ratio: 4 / 5;
